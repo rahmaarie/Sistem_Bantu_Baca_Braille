@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+venv/
+env/
+.venv/
+
+*.zip
+*.rar
+*.7z
+
+.DS_Store
+Thumbs.dbKey.txt 
