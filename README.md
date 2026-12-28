@@ -2,6 +2,9 @@
 
 Aplikasi terjemahan Braille ke Latin menggunakan **CNN** dan **YOLO**, dibangun dengan **Streamlit**.
 
+<img width="1917" height="972" alt="image" src="https://github.com/user-attachments/assets/70983d30-4c45-4e52-929f-0d7a0b3c6497" />
+
+
 ## Struktur Folder
 
 ```
